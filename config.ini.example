@@ -1,7 +1,7 @@
 [DomainMapper]
 # Локальный режим загрузки (yes/no)
 localplatform = no
-localdns = no
+localdns = yes
 
 # Сервисы для проверки через запятую, без учета регистра (например: all, youtube, google, telegram, custom)
 service =
